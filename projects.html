@@ -274,6 +274,150 @@
       </div>
     </div>
 
+<div class="project-card">
+  <div class="project-header">
+    <h3>
+      <i class="fas fa-headset" style="color: #2563eb;"></i>
+      IT Helpdesk System - O.R. Tambo District Municipality
+    </h3>
+
+    <div class="project-links">
+      <a href="https://github.com/Olwabo/it-helpdesk.git"
+         target="_blank"
+         class="project-btn">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+    </div>
+  </div>
+
+  <div class="project-body">
+    <p>
+      <strong>Project Overview:</strong>
+      A full-stack, role-based IT helpdesk system built for the O.R. Tambo
+      District Municipality. The system replaces scattered email and phone
+      requests with a single, trackable workflow where staff log IT problems,
+      the Helpdesk Manager assigns them to technicians, and technicians
+      resolve them with a two-step verification process. Every action on
+      every ticket is written to an immutable audit log, so nothing gets
+      lost and nothing can be edited after the fact.
+    </p>
+
+    <div class="project-details">
+      <div class="project-features">
+        <strong><i class="fas fa-list-check"></i> Key Features:</strong>
+        <ul>
+          <li>Three distinct user roles: General Staff, Technician, and Admin</li>
+          <li>Public self sign-up for general staff accounts</li>
+          <li>Ticket submission with description, urgency level, and optional screenshot attachment</li>
+          <li>Admin assignment of tickets to technicians with instructions and a deadline</li>
+          <li>Technician workflow: start work and mark a ticket as resolved with a short note</li>
+          <li>Two-step verification: the reporter must confirm or reject the resolution before a ticket can be closed</li>
+          <li>Staff can edit or cancel their own tickets while they are still Open</li>
+          <li>Admin override to close tickets that staff never confirm</li>
+          <li>Full activity timeline for every ticket, visible to the admin and the technician</li>
+          <li>System-wide activity log with filtering by action type</li>
+          <li>Role-based dashboards with sidebar navigation for each user type</li>
+          <li>Add Technician form that creates the account and emails login credentials</li>
+          <li>User management: edit any user's name, email, and cell number</li>
+          <li>Self-service profile updates for all users</li>
+          <li>Forgot Password flow using a 6-digit OTP sent by email</li>
+          <li>Password change from the profile page</li>
+          <li>Unique validation on username, email, staff number, and cell number</li>
+          <li>Responsive layout for desktop, tablet, and mobile</li>
+        </ul>
+      </div>
+
+      <div class="project-tech">
+        <strong><i class="fas fa-code"></i> Technologies Used:</strong>
+        <div class="tech-tags">
+          <span class="skill-tag"><i class="fas fa-hashtag"></i> C#</span>
+          <span class="skill-tag"><i class="fab fa-microsoft"></i> ASP.NET Core</span>
+          <span class="skill-tag"><i class="fas fa-database"></i> SQL Server</span>
+          <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
+          <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+          <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+          <span class="skill-tag"><i class="fas fa-plug"></i> ADO.NET</span>
+          <span class="skill-tag"><i class="fas fa-envelope"></i> MailKit (SMTP)</span>
+          <span class="skill-tag"><i class="fas fa-book"></i> Swagger / OpenAPI</span>
+          <span class="skill-tag"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-cogs"></i> How It Works:</strong>
+      <p>
+        Staff members sign up or log in and are routed to the dashboard for
+        their role. A general staff member submits a ticket describing the IT
+        problem and can attach a screenshot. The Helpdesk Manager sees the new
+        ticket, picks a technician, and assigns it with instructions and a
+        deadline. The technician starts work, and when the problem is fixed
+        they mark the ticket as Resolved with a short note. The reporter is
+        then asked to Confirm Fixed or Not Fixed. If they confirm, the ticket
+        moves to Confirmed and the manager closes it. If they say Not Fixed,
+        the ticket goes back to InProgress for another attempt. Every step is
+        recorded in the audit log with the performer, the old status, the new
+        status, an optional note, and a UTC timestamp.
+      </p>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-route"></i> Ticket Lifecycle:</strong>
+      <p>
+        Open → Assigned → InProgress → Resolved → Confirmed → Closed
+        <br>
+        From Resolved, the ticket can also go back to InProgress if the
+        reporter clicks Not Fixed.
+      </p>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-user-shield"></i> Roles and Permissions:</strong>
+      <p>
+        General Staff submit tickets, track their own tickets, edit or cancel
+        Open tickets, confirm or reject resolutions, and manage their profile.
+        Technicians see only their assigned tickets, start work, resolve with
+        a note, and can view the timeline of their own tickets. Admin sees
+        every ticket in the system, assigns work, closes and reopens tickets,
+        manages all users, adds technicians, and views the full activity log.
+      </p>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-clipboard-list"></i> Audit Trail:</strong>
+      <p>
+        Every meaningful action on a ticket is written to the TicketActivity
+        table: Created, Assigned, Started, Resolved, Confirmed,
+        ResolutionRejected, Closed, Reopened, Cancelled, and Edited. Activity
+        rows are immutable so the history of a ticket can always be trusted.
+      </p>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-lightbulb"></i> Design Decisions:</strong>
+      <p>
+        Deletion of tickets and users is deliberately not supported. Instead,
+        tickets are Cancelled or Closed, and users are Deactivated. This keeps
+        the audit trail intact, which is essential in a government
+        environment. Passwords are currently stored in plain text as a first
+        draft, and password hashing is planned as the next enhancement.
+      </p>
+    </div>
+
+    <div class="project-how">
+      <strong><i class="fas fa-rocket"></i> Future Enhancements:</strong>
+      <p>
+        Password hashing with BCrypt or PBKDF2, comments on tickets for
+        threaded discussion, reassigning a ticket to a different technician,
+        deactivating users, managing lookup tables from the admin dashboard,
+        search and paging, real-time notifications with SignalR, exporting
+        reports as CSV or PDF, and support for multiple municipalities in one
+        installation.
+      </p>
+    </div>
+  </div>
+</div>
+
     <div class="project-card">
       <div class="project-header">
         <h3><i class="fas fa-chart-line" style="color: #2563eb;"></i> Automated Social Media Time-Series Analysis and Visualization System</h3>
