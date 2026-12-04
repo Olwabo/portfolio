@@ -505,3 +505,42 @@ body.light-mode .hero-section {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Hide the short text by default on desktop */
+.cv-text-short {
+  display: none;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 850px) {
+  /* Navbar adjustments to fit everything */
+  .nav-actions {
+    gap: 0.5rem;
+  }
+  
+  .btn-cv {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  /* Switch to the shorter CV text */
+  .cv-text-full {
+    display: none;
+  }
+  .cv-text-short {
+    display: inline;
+  }
+
+  /* Stack the Hero buttons so they don't overflow */
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    margin: 1.5rem auto 0;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+    justify-content: center;
+  }
+}
