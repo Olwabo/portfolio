@@ -1,47 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Olwabo Salelo · Experience</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<div class="container">
-  <nav class="navbar">
-    <div class="logo">Olwabo <span>Salelo</span></div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-      <i class="fas fa-bars"></i>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
-      <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
-      <li><a href="philosophy.html"><i class="fas fa-brain"></i> Philosophy</a></li>
-      <li><a href="skills.html"><i class="fas fa-cogs"></i> Skills</a></li>
-      <li><a href="projects.html"><i class="fas fa-folder-open"></i> Projects</a></li>
-      <li><a href="experience.html" class="active"><i class="fas fa-briefcase"></i> Experience</a></li>
-      <li><a href="education.html"><i class="fas fa-graduation-cap"></i> Education</a></li>
-      <li><a href="certificates.html"><i class="fas fa-certificate"></i> Certificates</a></li>
-      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-    </ul>
-  </nav>
 
-  <section class="page-section active-section">
-    <h2 class="section-title"><i class="fas fa-briefcase"></i> Experience</h2>
-
-    <div class="experience-section">
-      <h3 class="experience-section-title"><i class="fas fa-chalkboard-teacher" style="color: #2563eb;"></i> Tutoring Experience</h3>
+  <div class="navbar-container">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="status-dot"></span> Olwabo<span class="logo-accent">Salelo</span>
+      </a>
       
-      <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <h4>Tutor - Information Systems 2 (Systems Analysis and Design)</h4>
-            <span class="exp-org"><i class="fas fa-university"></i> iYunivesithi Walter Sisulu</span>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#roles">Roles</a></li>
+        <li><a href="index.html#explore">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="Olwabo_Salelo_CV.pdf" target="_blank" class="btn-cv">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title"><span class="gradient-text">Experience</span></h1>
+      <p class="page-subtitle">A timeline of my tutoring roles, hackathons, and collaborative industry projects.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      
+      <!-- TUTORING -->
+      <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+        <h2 class="section-title"><i class="fas fa-chalkboard-teacher" style="color: var(--purple); margin-right: 0.5rem;"></i> Tutoring Experience</h2>
+      </div>
+      
+      <div class="roles-grid" style="grid-template-columns: 1fr;">
+        
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3>Tutor - Information Systems 2</h3>
+              <span class="exp-org"><i class="fas fa-university"></i> iYunivesithi Walter Sisulu</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 2025</span>
           </div>
-          <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 2025</span>
-        </div>
-        <div class="exp-body">
           <ul class="exp-list">
             <li>Assisted second-year students in understanding SDLC concepts, data flow diagrams, and system modelling techniques.</li>
             <li>Conducted weekly tutorial sessions and offered one-on-one academic support.</li>
@@ -49,360 +70,198 @@
             <li>Improved communication, mentoring, and presentation skills through continuous peer engagement.</li>
           </ul>
         </div>
-      </div>
-    </div>
 
-    <div class="exp-card">
-  <div class="exp-header">
-    <div>
-      <h4>Tutor - Information Systems 3</h4>
-      <span class="exp-org">
-        <i class="fas fa-university"></i> iYunivesithi Walter Sisulu
-      </span>
-    </div>
-    <span class="exp-date-badge">
-      <i class="far fa-calendar-alt"></i> 2026
-    </span>
-  </div>
-
-  <div class="exp-body">
-    <p class="exp-description">
-      Provide academic support to third-year Information Systems students,
-      helping them understand advanced technical concepts and apply them to
-      practical business and database solutions.
-    </p>
-
-    <ul class="exp-list">
-      <li>Facilitate tutorial sessions in Project Management, covering planning, scheduling, risk management, and team coordination in IT projects.</li>
-      <li>Support students in Advanced Data Modelling and Advanced SQL, including complex queries, database design, optimisation, and translating business requirements into reliable database solutions.</li>
-      <li>Guide students in Transaction Management and Database Management, with emphasis on data integrity, concurrency, recovery, security, and database administration.</li>
-      <li>Explain Business Intelligence and Data Warehouses through practical examples, covering data integration, analytical reporting, dimensional modelling, and data-driven decision-making.</li>
-      <li>Provide one-on-one guidance and constructive feedback to strengthen students' confidence, analytical thinking, problem-solving, and technical communication skills.</li>
-    </ul>
-
-    <div class="exp-skills">
-      <span class="skill-tag"><i class="fas fa-project-diagram"></i> Project Management</span>
-      <span class="skill-tag"><i class="fas fa-sitemap"></i> Data Modelling</span>
-      <span class="skill-tag"><i class="fas fa-database"></i> Advanced SQL</span>
-      <span class="skill-tag"><i class="fas fa-exchange-alt"></i> Transaction Management</span>
-      <span class="skill-tag"><i class="fas fa-chart-bar"></i> Business Intelligence</span>
-      <span class="skill-tag"><i class="fas fa-warehouse"></i> Data Warehousing</span>
-    </div>
-  </div>
-</div>
-
-<div class="experience-section">
-  <h3 class="experience-section-title">
-    <i class="fas fa-coins" style="color: #2563eb;"></i> FinTech Experience
-  </h3>
-
-  <div class="exp-card">
-    <div class="exp-header">
-      <div>
-        <h4>UCT–CORTEX HUB FinTech Lab 2026 Winter School</h4>
-        <span class="exp-org">
-          <i class="fas fa-university"></i> University of Cape Town · CORTEX Hub
-        </span>
-      </div>
-
-      <span class="exp-date-badge">
-        <i class="far fa-calendar-alt"></i> 2026
-      </span>
-    </div>
-
-    <div class="exp-body">
-
-      <p class="exp-description">
-        Participated in the UCT–CORTEX HUB FinTech Lab 2026 Winter School,
-        an intensive learning and collaborative programme focused on emerging
-        financial technologies, digital innovation, and the development of
-        technology-driven financial solutions.
-      </p>
-
-      <ul class="exp-list">
-
-        <li>
-          Explored <strong>Open Banking</strong> and how secure APIs can allow
-          customers to share financial information and enable third-party
-          applications to build innovative financial services.
-        </li>
-
-        <li>
-          Learned about the role of <strong>Open Banking in FinTech</strong>,
-          including API-based financial services, data sharing, financial
-          innovation, improved customer experiences, and the development of
-          personalised financial products.
-        </li>
-
-        <li>
-          Gained an introduction to <strong>Blockchain technology</strong>,
-          including decentralised systems, distributed ledgers, transactions,
-          transparency, security, and how blockchain can be applied to
-          financial services.
-        </li>
-
-        <li>
-          Explored how blockchain and other emerging technologies can be used
-          to improve areas such as payments, digital identity, financial
-          transactions, record keeping, and trust between participants.
-        </li>
-
-        <li>
-          Gained practical exposure to <strong>FastAPI</strong> for developing
-          modern Python-based APIs and backend services.
-        </li>
-
-        <li>
-          Gained an introduction to <strong>React</strong> for developing
-          interactive and component-based user interfaces for web
-          applications.
-        </li>
-
-        <li>
-          Collaborated with students from other South African universities,
-          including the <strong>University of Fort Hare</strong> and
-          <strong>Rhodes University</strong>, gaining experience in
-          cross-university teamwork and knowledge sharing.
-        </li>
-
-        <li>
-          Applied concepts learned during the Winter School in a practical
-          <strong>FinTech Hackathon</strong>, working with students from
-          different universities to identify financial challenges and develop
-          technology-based solutions.
-        </li>
-
-        <li>
-          Strengthened skills in <strong>FinTech innovation, teamwork,
-          problem-solving, API development, frontend development, research,
-          communication, and presenting technical solutions</strong>.
-        </li>
-
-      </ul>
-
-      <div class="exp-skills">
-        <span class="skill-tag">
-          <i class="fas fa-university"></i> Open Banking
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-link"></i> Blockchain
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-code"></i> FastAPI
-        </span>
-
-        <span class="skill-tag">
-          <i class="fab fa-react"></i> React
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-coins"></i> FinTech
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-users"></i> Cross-University Collaboration
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-lightbulb"></i> Innovation
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-puzzle-piece"></i> Problem-Solving
-        </span>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="exp-card hackathon">
-    <div class="exp-header">
-      <div>
-        <h4>
-          <i class="fas fa-trophy" style="color: #f59e0b;"></i>
-          FinTech Innovation Hackathon
-        </h4>
-
-        <span class="exp-org">
-          <i class="fas fa-users"></i>
-          Inter-University Collaboration
-        </span>
-      </div>
-
-      <span class="exp-date-badge">
-        <i class="far fa-calendar-alt"></i> 2026
-      </span>
-    </div>
-
-    <div class="exp-body">
-
-      <p class="exp-description">
-        Participated in a FinTech hackathon following the UCT–CORTEX HUB
-        FinTech Lab Winter School, collaborating with students from different
-        universities to design and develop innovative technology-based
-        solutions to real-world financial challenges.
-      </p>
-
-      <ul class="exp-list">
-
-        <li>
-          Worked as part of a multidisciplinary team with students from
-          different universities to identify a real-world financial problem
-          and develop a practical FinTech solution.
-        </li>
-
-        <li>
-          Applied knowledge gained from the Winter School, including
-          <strong>Open Banking, Blockchain, APIs, FastAPI, and React</strong>,
-          during the development of the solution.
-        </li>
-
-        <li>
-          Participated in the complete development process, from
-          <strong>problem identification and research to system design,
-          development, testing, and presentation</strong>.
-        </li>
-
-        <li>
-          Collaborated remotely and in person with students from different
-          academic backgrounds, improving communication, teamwork, and
-          collaborative software development skills.
-        </li>
-
-        <li>
-          Developed and presented a working prototype demonstrating how
-          technology can be used to address challenges within the financial
-          services sector.
-        </li>
-
-        <li>
-          Strengthened practical skills in <strong>FinTech development,
-          innovation, software development, system design, teamwork,
-          presentation, and problem-solving under time constraints</strong>.
-        </li>
-
-      </ul>
-
-      <div class="exp-skills">
-
-        <span class="skill-tag">
-          <i class="fas fa-coins"></i> FinTech
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-university"></i> Open Banking
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-link"></i> Blockchain
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-bolt"></i> FastAPI
-        </span>
-
-        <span class="skill-tag">
-          <i class="fab fa-react"></i> React
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-users"></i> Teamwork
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-sitemap"></i> System Design
-        </span>
-
-        <span class="skill-tag">
-          <i class="fas fa-rocket"></i> Innovation
-        </span>
-
-      </div>
-
-    </div>
-  </div>
-
-</div>
-
-    <div class="experience-section">
-      <h3 class="experience-section-title"><i class="fas fa-code" style="color: #2563eb;"></i> Hackathon Experience</h3>
-
-      <div class="exp-card hackathon">
-        <div class="exp-header">
-          <div>
-            <h4><i class="fas fa-trophy" style="color: #f59e0b;"></i> AIDC Hackathon</h4>
-            <span class="exp-org"><i class="fas fa-map-pin"></i> Port Elizabeth</span>
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3>Tutor - Information Systems 3</h3>
+              <span class="exp-org"><i class="fas fa-university"></i> iYunivesithi Walter Sisulu</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 2026</span>
           </div>
-          <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 1-3 August 2025</span>
-        </div>
-        <div class="exp-body">
-          <p class="exp-description">Participated in the AIDC Eastern Cape Hackathon, focused on innovative solutions aligned with the Eastern Cape Automotive Masterplan 2035 pillars.</p>
+          <p class="exp-desc">Provide academic support to third-year Information Systems students, helping them understand advanced technical concepts and apply them to practical business and database solutions.</p>
           <ul class="exp-list">
-            <li>Collaborated with a diverse team to identify problems, propose solutions, and develop a working prototype addressing a real-world challenge.</li>
-            <li>Conducted research, designed system models (ERD, user journeys, flowcharts), and built a feasible project prototype.</li>
-            <li>Delivered final presentations including a 5-minute video, working demo, and comprehensive project documentation.</li>
-            <li>Gained practical skills in teamwork, time management, problem-solving, and innovation while adhering to submission deadlines and judging criteria.</li>
+            <li>Facilitate tutorial sessions in Project Management, covering planning, scheduling, risk management, and team coordination.</li>
+            <li>Support students in Advanced Data Modelling and Advanced SQL, including complex queries and database design.</li>
+            <li>Guide students in Transaction Management and Database Management, with emphasis on data integrity and security.</li>
+            <li>Explain Business Intelligence and Data Warehouses through practical examples and dimensional modelling.</li>
           </ul>
-          <div class="exp-skills">
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-project-diagram"></i> Project Management</span>
+            <span class="skill-tag"><i class="fas fa-sitemap"></i> Data Modelling</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> Advanced SQL</span>
+            <span class="skill-tag"><i class="fas fa-exchange-alt"></i> Transaction Management</span>
+            <span class="skill-tag"><i class="fas fa-chart-bar"></i> Business Intelligence</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FINTECH -->
+      <div class="section-header" style="text-align: left; margin-top: 4rem; margin-bottom: 2rem;">
+        <h2 class="section-title"><i class="fas fa-coins" style="color: var(--purple); margin-right: 0.5rem;"></i> FinTech Experience</h2>
+      </div>
+
+      <div class="roles-grid" style="grid-template-columns: 1fr;">
+        
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3>UCT–CORTEX HUB FinTech Lab 2026</h3>
+              <span class="exp-org"><i class="fas fa-university"></i> University of Cape Town · CORTEX Hub</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 2026</span>
+          </div>
+          <p class="exp-desc">Participated in an intensive learning and collaborative programme focused on emerging financial technologies, digital innovation, and technology-driven financial solutions.</p>
+          <ul class="exp-list">
+            <li>Explored <strong>Open Banking</strong> and how secure APIs allow customers to share financial information.</li>
+            <li>Gained an introduction to <strong>Blockchain technology</strong>, including decentralised systems and distributed ledgers.</li>
+            <li>Gained practical exposure to <strong>FastAPI</strong> for developing modern Python-based APIs.</li>
+            <li>Gained an introduction to <strong>React</strong> for developing interactive component-based user interfaces.</li>
+            <li>Collaborated with students from Fort Hare and Rhodes University in a practical <strong>FinTech Hackathon</strong>.</li>
+          </ul>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-university"></i> Open Banking</span>
+            <span class="skill-tag"><i class="fas fa-link"></i> Blockchain</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> FastAPI</span>
+            <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+            <span class="skill-tag"><i class="fas fa-users"></i> Collaboration</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect" style="border-left: 4px solid var(--purple);">
+          <div class="exp-header-flex">
+            <div>
+              <h3><i class="fas fa-trophy" style="color: var(--purple); margin-right: 0.5rem;"></i> FinTech Innovation Hackathon</h3>
+              <span class="exp-org"><i class="fas fa-users"></i> Inter-University Collaboration</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 2026</span>
+          </div>
+          <p class="exp-desc">Collaborated with students from different universities to design and develop innovative technology-based solutions to real-world financial challenges.</p>
+          <ul class="exp-list">
+            <li>Worked in a multidisciplinary team to identify a real-world financial problem and develop a practical FinTech solution.</li>
+            <li>Applied knowledge from the Winter School, including Open Banking, Blockchain, APIs, FastAPI, and React.</li>
+            <li>Participated in the complete development process from problem identification to system design and presentation.</li>
+            <li>Developed and presented a working prototype demonstrating how technology can address financial challenges.</li>
+          </ul>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-coins"></i> FinTech</span>
             <span class="skill-tag"><i class="fas fa-users"></i> Teamwork</span>
-            <span class="skill-tag"><i class="fas fa-clock"></i> Time Management</span>
-            <span class="skill-tag"><i class="fas fa-lightbulb"></i> Problem-Solving</span>
+            <span class="skill-tag"><i class="fas fa-sitemap"></i> System Design</span>
             <span class="skill-tag"><i class="fas fa-rocket"></i> Innovation</span>
           </div>
         </div>
+
       </div>
 
-      <div class="exp-card hackathon">
-        <div class="exp-header">
-          <div>
-            <h4><i class="fas fa-trophy" style="color: #f59e0b;"></i> ELIDZ-STP Hackathon 2025</h4>
-            <span class="exp-org"><i class="fas fa-map-pin"></i> East London</span>
+      <!-- HACKATHONS -->
+      <div class="section-header" style="text-align: left; margin-top: 4rem; margin-bottom: 2rem;">
+        <h2 class="section-title"><i class="fas fa-code" style="color: var(--purple); margin-right: 0.5rem;"></i> Hackathon Experience</h2>
+      </div>
+
+      <div class="roles-grid" style="grid-template-columns: 1fr;">
+
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3><i class="fas fa-trophy" style="color: var(--purple); margin-right: 0.5rem;"></i> AIDC Hackathon</h3>
+              <span class="exp-org"><i class="fas fa-map-pin"></i> Port Elizabeth</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> Aug 2025</span>
           </div>
-          <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> 25-28 November 2025</span>
-        </div>
-        <div class="exp-body">
-          <p class="exp-description">Participated in the Eastern Cape Innovation & Entrepreneurship Week Hackathon, developing an AI-powered SMME funding application.</p>
+          <p class="exp-desc">Focused on innovative solutions aligned with the Eastern Cape Automotive Masterplan 2035 pillars.</p>
           <ul class="exp-list">
-            <li>Collaborated with a team to design and implement a system that matches small businesses with funding opportunities, allowing users to review, edit, and submit applications.</li>
-            <li>Built a user-friendly platform with secure login, dashboards, and document management, while incorporating AI to automate funding matches.</li>
-            <li>Gained experience in system design, database management, AI integration, and application security.</li>
-            <li>Delivered final presentation including a 5-minute demo video, working prototype, and detailed project documentation.</li>
-            <li>Enhanced skills in problem-solving, teamwork, innovation, and professional presentation under tight deadlines.</li>
+            <li>Collaborated with a diverse team to identify problems, propose solutions, and develop a working prototype.</li>
+            <li>Conducted research, designed system models (ERD, user journeys, flowcharts), and built a feasible prototype.</li>
+            <li>Delivered final presentations including a 5-minute video, working demo, and comprehensive documentation.</li>
           </ul>
-          <div class="exp-skills">
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-users"></i> Teamwork</span>
+            <span class="skill-tag"><i class="fas fa-clock"></i> Time Management</span>
+            <span class="skill-tag"><i class="fas fa-lightbulb"></i> Problem-Solving</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3><i class="fas fa-trophy" style="color: var(--purple); margin-right: 0.5rem;"></i> Inter-Varsity Hackathon</h3>
+              <span class="exp-org"><i class="fas fa-map-pin"></i> KuGompo City (East London) · Cortex Hub</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> Oct 2025</span>
+          </div>
+          <p class="exp-desc">An inter-varsity hackathon bringing together WSU, NMU, Fort Hare, and Eduvos, guided by the theme: "From Ideas to Impact: Building Innovative Technology Solutions for Real-World Challenges," aligned with the Walter Sisulu Vision 2040+.</p>
+          <ul class="exp-list">
+            <li>Collaborated with a multidisciplinary team across five higher education institutions to identify a real-world challenge.</li>
+            <li>Conducted user research, designed system models, and built a working prototype to address community impact.</li>
+            <li>Presented the final pitch and demo to a panel of judges, demonstrating the solution's potential for real-world impact.</li>
+          </ul>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-users"></i> Cross-University Teamwork</span>
+            <span class="skill-tag"><i class="fas fa-lightbulb"></i> Innovation</span>
+            <span class="skill-tag"><i class="fas fa-sitemap"></i> System Design</span>
+            <span class="skill-tag"><i class="fas fa-comments"></i> Presentation</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <div class="exp-header-flex">
+            <div>
+              <h3><i class="fas fa-trophy" style="color: var(--purple); margin-right: 0.5rem;"></i> ELIDZ-STP Hackathon 2025</h3>
+              <span class="exp-org"><i class="fas fa-map-pin"></i> East London</span>
+            </div>
+            <span class="exp-date-badge"><i class="far fa-calendar-alt"></i> Nov 2025</span>
+          </div>
+          <p class="exp-desc">Developed an AI-powered SMME funding application during the Eastern Cape Innovation & Entrepreneurship Week.</p>
+          <ul class="exp-list">
+            <li>Designed a system that matches small businesses with funding opportunities, allowing users to submit applications.</li>
+            <li>Built a user-friendly platform with secure login, dashboards, document management, and AI automated funding matches.</li>
+            <li>Gained experience in system design, database management, AI integration, and application security.</li>
+            <li>Delivered final presentation including a 5-minute demo video, working prototype, and detailed documentation.</li>
+          </ul>
+          <div class="skills-wrapper">
             <span class="skill-tag"><i class="fas fa-robot"></i> AI Integration</span>
             <span class="skill-tag"><i class="fas fa-database"></i> Database Management</span>
-            <span class="skill-tag"><i class="fas fa-lock"></i> Application Security</span>
+            <span class="skill-tag"><i class="fas fa-lock"></i> App Security</span>
             <span class="skill-tag"><i class="fas fa-sitemap"></i> System Design</span>
-            <span class="skill-tag"><i class="fas fa-users"></i> Teamwork</span>
-            <span class="skill-tag"><i class="fas fa-presentation"></i> Professional Presentation</span>
           </div>
         </div>
-      </div>
-    </div>
 
+      </div>
+
+    </div>
   </section>
 
-  <div class="footer">
-  <span>
-    <i class="far fa-copyright"></i> 
-    2026 Olwabo Salelo · ICT Portfolio
-  </span>
-  <span class="social-icons">
-    <a href="https://github.com/Olwabo" target="_blank">
-      <i class="fab fa-github"></i>
-    </a>
-    <a href="https://www.linkedin.com/in/olwabo-salelo-0a4a72297/" target="_blank">
-      <i class="fab fa-linkedin-in"></i>
-    </a>
-    <a href="mailto:saleloolwabo99@gmail.com">
-      <i class="fas fa-envelope"></i>
-    </a>
-  </span>
-</div>
-</div>
-<script src="script.js"></script>
+  <!-- PREVIOUS / NEXT NAVIGATION -->
+  <div class="custom-page-navigation">
+    <div class="container nav-grid">
+      
+      <a href="skills.html" class="nav-card prev">
+        <span class="nav-dir"><i class="fas fa-arrow-left"></i> PREVIOUS</span>
+        <span class="nav-title">Skills</span>
+      </a>
+
+      <a href="projects.html" class="nav-card next">
+        <span class="nav-dir">NEXT <i class="fas fa-arrow-right"></i></span>
+        <span class="nav-title">Projects</span>
+      </a>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-socials">
+        <a href="https://github.com/Olwabo" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/olwabo-salelo-0a4a72297/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:saleloolwabo99@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Olwabo Salelo · ICT Portfolio
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

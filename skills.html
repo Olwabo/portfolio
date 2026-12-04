@@ -1,199 +1,201 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Olwabo Salelo · Skills</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<div class="container">
-  <nav class="navbar">
-    <div class="logo">Olwabo <span>Salelo</span></div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-      <i class="fas fa-bars"></i>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
-      <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
-      <li><a href="philosophy.html"><i class="fas fa-brain"></i> Philosophy</a></li>
-      <li><a href="skills.html" class="active"><i class="fas fa-cogs"></i> Skills</a></li>
-      <li><a href="projects.html"><i class="fas fa-folder-open"></i> Projects</a></li>
-      <li><a href="experience.html"><i class="fas fa-briefcase"></i> Experience</a></li>
-      <li><a href="education.html"><i class="fas fa-graduation-cap"></i> Education</a></li>
-      <li><a href="certificates.html"><i class="fas fa-certificate"></i> Certificates</a></li>
-      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-    </ul>
-  </nav>
 
-  <section class="page-section active-section">
-    <h2 class="section-title"><i class="fas fa-cogs"></i> Skills</h2>
-
-    <h3 class="skill-category-title"><i class="fas fa-code"></i> Technical Skills</h3>
-    
-    <div class="skill-category">
-      <h4><i class="fas fa-terminal"></i> Programming Languages</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
-        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
-        <span class="skill-tag"><i class="fas fa-code"></i> C#</span>
-        <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
-        <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
-        <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
-        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
-        <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
-        <span class="skill-tag"><i class="fab fa-vuejs"></i> VB.NET</span>
+  <div class="navbar-container">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="status-dot"></span> Olwabo<span class="logo-accent">Salelo</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#roles">Roles</a></li>
+        <li><a href="index.html#explore">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="Olwabo_Salelo_CV.pdf" target="_blank" class="btn-cv">
+          <i class="fas fa-download"></i> Download CV
+        </a>
       </div>
+    </nav>
+  </div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-title"><span class="gradient-text">Skills</span> & Expertise</h1>
+      <p class="page-subtitle">A breakdown of my technical capabilities and soft skills.</p>
     </div>
+  </header>
 
-    <div class="skill-category">
-      <h4><i class="fas fa-globe"></i> Web Development</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
-        <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
-        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
-        <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
-        <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+  <section class="section">
+    <div class="container">
+      
+      <div class="section-header">
+        <h2 class="section-title">Technical Skills</h2>
       </div>
+      
+      <div class="roles-grid">
+        
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-terminal"></i> Languages</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> C#</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
+            <span class="skill-tag"><i class="fab fa-vuejs"></i> VB.NET</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-globe"></i> Web Development</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
+            <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-database"></i> Databases</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+            <span class="skill-tag"><i class="fas fa-search"></i> SQL Queries</span>
+            <span class="skill-tag"><i class="fas fa-project-diagram"></i> Database Design</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-plug"></i> API Integration</span>
+            <span class="skill-tag"><i class="fas fa-lock"></i> Auth Systems</span>
+            <span class="skill-tag"><i class="fas fa-bolt"></i> FastAPI</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+            <span class="skill-tag"><i class="fas fa-palette"></i> UI/UX Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-code-branch"></i> Version Control</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-sitemap"></i> System Design</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-diagram-project"></i> UML Diagrams</span>
+            <span class="skill-tag"><i class="fas fa-table"></i> ERD Design</span>
+            <span class="skill-tag"><i class="fas fa-clipboard-list"></i> Requirements</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-cogs"></i> Automation</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-robot"></i> Match-Making Systems</span>
+            <span class="skill-tag"><i class="fas fa-play-circle"></i> App Automation</span>
+          </div>
+        </div>
+
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-shield-alt"></i> Security</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag"><i class="fas fa-check-circle"></i> Data Validation</span>
+            <span class="skill-tag"><i class="fas fa-lock"></i> Password Hashing</span>
+            <span class="skill-tag"><i class="fas fa-user-lock"></i> Auth</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-header" style="margin-top: 4rem;">
+        <h2 class="section-title">Soft Skills</h2>
+      </div>
+      
+      <div class="roles-grid">
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-lightbulb"></i> Problem-Solving</h3>
+          <p>Strong analytical mindset with a focus on debugging and resolving complex technical issues.</p>
+        </div>
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-comments"></i> Communication</h3>
+          <p>Experienced in communicating technical concepts clearly to clients, stakeholders, and peers.</p>
+        </div>
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-clock"></i> Time Management</h3>
+          <p>Skilled at task prioritization and delivering projects within tight deadlines.</p>
+        </div>
+        <div class="role-card hover-effect">
+          <h3><i class="fas fa-search"></i> Attention to Detail</h3>
+          <p>Meticulous approach to writing clean, maintainable code and thorough documentation.</p>
+        </div>
+      </div>
+
     </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-database"></i> Database Management</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
-        <span class="skill-tag"><i class="fas fa-search"></i> SQL Queries</span>
-        <span class="skill-tag"><i class="fas fa-project-diagram"></i> Database Design</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-server"></i> Backend Development</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-plug"></i> API Integration</span>
-        <span class="skill-tag"><i class="fas fa-lock"></i> Authentication Systems</span>
-        <span class="skill-tag"><i class="fas fa-paper-plane"></i> Form Handling</span>
-        <span class="skill-tag"><i class="fas fa-bolt"></i> FastAPI</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-paint-brush"></i> Frontend Development</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
-        <span class="skill-tag"><i class="fas fa-palette"></i> UI/UX Fundamentals</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-code-branch"></i> Version Control</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
-        <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-cloud"></i> Cloud & Hosting</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-upload"></i> Deploying PHP/MySQL Apps</span>
-        <span class="skill-tag"><i class="fas fa-cpanel"></i> cPanel</span>
-        <span class="skill-tag"><i class="fas fa-server"></i> XAMPP</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-robot"></i> AI Integration</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-brain"></i> OpenAI</span>
-        <span class="skill-tag"><i class="fas fa-star"></i> Gemini</span>
-        <span class="skill-tag"><i class="fas fa-link"></i> AI API Integration</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-sitemap"></i> System Design</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-diagram-project"></i> UML Diagrams</span>
-        <span class="skill-tag"><i class="fas fa-table"></i> ERD Design</span>
-        <span class="skill-tag"><i class="fas fa-clipboard-list"></i> Requirements Gathering</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-cogs"></i> Automation</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-robot"></i> Automated Match-Making Systems</span>
-        <span class="skill-tag"><i class="fas fa-play-circle"></i> Application Automation</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-shield-alt"></i> Security Practices</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-check-circle"></i> Data Validation</span>
-        <span class="skill-tag"><i class="fas fa-lock"></i> Password Hashing</span>
-        <span class="skill-tag"><i class="fas fa-user-lock"></i> User Authentication</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h4><i class="fas fa-link"></i> Additional Skills</h4>
-      <div class="skills-wrapper">
-        <span class="skill-tag"><i class="fas fa-pencil-ruler"></i> Figma</span>
-        <span class="skill-tag"><i class="fas fa-paint-brush"></i> Canva</span>
-        <span class="skill-tag"><i class="fas fa-check-circle"></i> Testing & QA</span>
-        <span class="skill-tag"><i class="fas fa-exchange-alt"></i> API Data Handling</span>
-        <span class="skill-tag"><i class="fas fa-code"></i> JSON Management</span>
-        <span class="skill-tag"><i class="fas fa-link"></i> Blockchain</span>
-      </div>
-    </div>
-
-    <h3 class="skill-category-title" style="margin-top: 2.5rem;"><i class="fas fa-users"></i> Soft Skills</h3>
-    
-    <div class="soft-skills-grid">
-      <div class="soft-skill-item">
-        <i class="fas fa-lightbulb" style="color: #2563eb;"></i>
-        <span>Problem-Solving & Debugging</span>
-      </div>
-      <div class="soft-skill-item">
-        <i class="fas fa-comments" style="color: #2563eb;"></i>
-        <span>Communication with Clients/Stakeholders</span>
-      </div>
-      <div class="soft-skill-item">
-        <i class="fas fa-clock" style="color: #2563eb;"></i>
-        <span>Time Management & Task Prioritization</span>
-      </div>
-      <div class="soft-skill-item">
-        <i class="fas fa-search" style="color: #2563eb;"></i>
-        <span>Attention to Detail</span>
-      </div>
-      <div class="soft-skill-item">
-        <i class="fas fa-file-alt" style="color: #2563eb;"></i>
-        <span>Project Documentation & Reporting</span>
-      </div>
-    </div>
-
   </section>
 
-  <div class="footer">
-  <span>
-    <i class="far fa-copyright"></i> 
-    2026 Olwabo Salelo · ICT Portfolio
-  </span>
-  <span class="social-icons">
-    <a href="https://github.com/Olwabo" target="_blank">
-      <i class="fab fa-github"></i>
-    </a>
-    <a href="https://www.linkedin.com/in/olwabo-salelo-0a4a72297/" target="_blank">
-      <i class="fab fa-linkedin-in"></i>
-    </a>
-    <a href="mailto:saleloolwabo99@gmail.com">
-      <i class="fas fa-envelope"></i>
-    </a>
-  </span>
-</div>
-</div>
-<script src="script.js"></script>
+  <!-- NEW PREV/NEXT NAVIGATION -->
+  <div class="custom-page-navigation">
+    <div class="container nav-grid">
+      
+      <a href="index.html" class="nav-card prev">
+        <span class="nav-dir"><i class="fas fa-arrow-left"></i> PREVIOUS</span>
+        <span class="nav-title">Home</span>
+      </a>
+
+      <a href="experience.html" class="nav-card next">
+        <span class="nav-dir">NEXT <i class="fas fa-arrow-right"></i></span>
+        <span class="nav-title">Experience</span>
+      </a>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-socials">
+        <a href="https://github.com/Olwabo" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/olwabo-salelo-0a4a72297/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:saleloolwabo99@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Olwabo Salelo · ICT Portfolio
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
